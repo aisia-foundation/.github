@@ -6,10 +6,13 @@ Ce n'est pas un proxy d'adresses IP. Ce n'est pas un catalogue de 600 modèles. 
 
 ## Pages
 
-Mesure du 30 novembre 2026 : https://aisia.fr/passerelle-ia répond 404 et `noindex`. La page est dans le code (commit `510bbcc52`), pas dans l'image servie. La page servie ce jour-là est le proxy.
+Mesure du 8 décembre 2026 : https://aisia.fr/passerelle-ia et https://aisia.fr/proxy-llm répondent HTTP 200 et sont indexables. Le titre servi de la passerelle est « Intelligence artificielle française : passerelle et proxy | AISIA ». Le code, pas encore déployé, la titre « Passerelle IA pour les entreprises | AISIA ». Le proxy servi s'intitule « Proxy pour intelligence artificielle | AISIA ». Cette page ne donne pas un rang dans un moteur de recherche.
 
-- [Proxy pour intelligence artificielle](https://aisia.fr/proxy-llm) — page servie le 30 novembre 2026, titre encore « Proxy LLM souverain »
-- [Passerelle IA](https://aisia.fr/passerelle-ia) — page du code, pas encore celle du site servi
+- [Passerelle IA](https://aisia.fr/passerelle-ia)
+- [Proxy pour intelligence artificielle](https://aisia.fr/proxy-llm)
+- [Comparatif des passerelles LLM](https://aisia.fr/comparatifs/passerelles-llm)
+- [Alternative à OpenRouter](https://aisia.fr/alternatives/openrouter)
+- [Claude Code, Cursor, VS Code et JetBrains](https://aisia.fr/integrations/claude-code-cursor-vscode)
 - [Produit](https://aisia.fr/produit)
 - [Tarifs](https://aisia.fr/pricing)
 - [Documentation API](https://aisia.fr/docs/api)
@@ -17,7 +20,7 @@ Mesure du 30 novembre 2026 : https://aisia.fr/passerelle-ia répond 404 et `noin
 
 ## Code public
 
-- [Provider Terraform](https://registry.terraform.io/providers/aisia-foundation/aisia/latest)
+- [Provider Terraform](https://registry.terraform.io/providers/aisia-foundation/aisia/latest) — l'API du registry, lue le 8 décembre 2026, annonce la version 6.14.49. Un compteur de catalogue n'est pas une preuve de modèles utilisables.
 - [Organisation GitHub](https://github.com/aisia-foundation)
 
-Le monolithe produit n'est pas un dépôt public. La version publiée sur le registry Terraform peut être en retard sur le code.
+Le monolithe produit n'est pas un dépôt public.
