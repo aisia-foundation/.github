@@ -1,26 +1,24 @@
 # AISIA
 
-Intelligence artificielle passerelle et intelligence artificielle proxy : une API compatible OpenAI devant des modèles locaux ou cloud. AISIA contrôle les droits et garde une trace.
+**AISIA** = **Artificial Intelligence Smart Integration Architecture**.
 
-Ce n'est pas un proxy d'adresses IP. Ce n'est pas un catalogue de 600 modèles. AISIA n'est pas qualifiée SecNumCloud ni HDS. Il n'y a pas d'organisation AISIA sur Hugging Face.
+Orchestration IA **local-first** (SaaS, BaaS, PaaS) : une API, des modèles locaux ou cloud, des droits et une trace. Ce n’est pas un proxy d’adresses IP. AISIA n’est pas qualifiée SecNumCloud ni HDS.
 
-## Pages
+Site : [aisia.fr](https://aisia.fr) · API : [api.aisia.fr](https://api.aisia.fr/health)
 
-Mesure du 8 décembre 2026 : https://aisia.fr/passerelle-ia et https://aisia.fr/proxy-llm répondent HTTP 200 et sont indexables. Le titre servi de la passerelle est « Intelligence artificielle française : passerelle et proxy | AISIA ». Le code, pas encore déployé, la titre « Passerelle IA pour les entreprises | AISIA ». Le proxy servi s'intitule « Proxy pour intelligence artificielle | AISIA ». Cette page ne donne pas un rang dans un moteur de recherche.
+## Pages publiques
 
-- [Passerelle IA](https://aisia.fr/passerelle-ia)
-- [Proxy pour intelligence artificielle](https://aisia.fr/proxy-llm)
-- [Comparatif des passerelles LLM](https://aisia.fr/comparatifs/passerelles-llm)
-- [Alternative à OpenRouter](https://aisia.fr/alternatives/openrouter)
-- [Claude Code, Cursor, VS Code et JetBrains](https://aisia.fr/integrations/claude-code-cursor-vscode)
 - [Produit](https://aisia.fr/produit)
 - [Tarifs](https://aisia.fr/pricing)
+- [Passerelle IA](https://aisia.fr/passerelle-ia)
+- [Proxy pour intelligence artificielle](https://aisia.fr/proxy-llm)
 - [Documentation API](https://aisia.fr/docs/api)
 - [Serveur MCP](https://aisia.fr/mcp)
+- [Claude Code, Cursor, VS Code](https://aisia.fr/integrations/claude-code-cursor-vscode)
 
-## Code public
+## Code public (cette organisation)
 
-- [Provider Terraform](https://registry.terraform.io/providers/aisia-foundation/aisia/latest) — l'API du registry, lue le 8 décembre 2026, annonce la version 6.14.49. Un compteur de catalogue n'est pas une preuve de modèles utilisables.
-- [Organisation GitHub](https://github.com/aisia-foundation)
+- [Provider Terraform](https://registry.terraform.io/providers/aisia-foundation/aisia/latest)
+- [Modules](https://github.com/orgs/aisia-foundation/repositories)
 
-Le monolithe produit n'est pas un dépôt public.
+Le monolithe produit reste un dépôt **privé**. Un tag Git n’est pas une cérémonie all-green.
