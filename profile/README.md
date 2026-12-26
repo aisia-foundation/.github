@@ -8,13 +8,13 @@ Site : [aisia.fr](https://aisia.fr) · API : [api.aisia.fr](https://api.aisia.fr
 
 ## Pages publiques
 
-- [Produit](https://aisia.fr/produit)
-- [Tarifs](https://aisia.fr/pricing)
-- [Passerelle IA](https://aisia.fr/passerelle-ia)
-- [Proxy pour intelligence artificielle](https://aisia.fr/proxy-llm)
-- [Documentation API](https://aisia.fr/docs/api)
-- [Serveur MCP](https://aisia.fr/mcp)
-- [Claude Code, Cursor, VS Code](https://aisia.fr/integrations/claude-code-cursor-vscode)
+- [Plateforme](https://aisia.fr/plateforme)
+- [Tarifs](https://aisia.fr/tarifs)
+- [Proxy et passerelle pour l’intelligence artificielle](https://aisia.fr/proxy-llm)
+- [Documentation API](https://aisia.fr/docs)
+- [Serveur MCP et agents (Claude Code, Cursor, VS Code)](https://aisia.fr/plateforme/mcp-agents)
+- [Conformité AI Act](https://aisia.fr/conformite-ai-act)
+- [État des services](https://aisia.fr/status)
 
 ## Code public (cette organisation)
 
